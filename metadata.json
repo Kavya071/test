@@ -1,0 +1,5 @@
+{
+  "name": "Rivo Partner App",
+  "description": "A lightweight PWA for Rivo Partner agents to track referrals and commissions.",
+  "requestFramePermissions": []
+}
